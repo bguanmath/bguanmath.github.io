@@ -8,10 +8,9 @@ last_modified_at: 2026-12-01
 
 This is the Participant Information Sheet for the In-Person Interview on the Use of MTH026 Teaching Materials and the Use of AI.
 
-MTH026教学材料与AI使用情况调查访谈参与者说明书
+## MTH026教学材料与AI使用情况调查访谈参与者说明书
 
 *You are being invited to participate in a research study. Before you decide whether to participate, it is important for you to understand why the research is being done and what it will involve. Please take time to read the following information carefully and feel free to ask us if you would like more information or if there is anything that you do not understand. Please also feel free to discuss this with your friends if you wish. We would like to stress that you do not have to accept this invitation and should only agree to take part if you want to.*
-
 *Thank you for reading this.*
 
 ### Title of Study
@@ -42,6 +41,7 @@ Research records will be kept for three years after the study ends and then secu
 Researcher: Bin Guan, MB337B, Department of Foundational Mathematics, School of Mathematics and Physics, XJTLU.
 
 If you are unhappy, or if there is a problem, please feel free to let me know by email or in person and I will try to help. If you remain unhappy or have a complaint which you feel you cannot come to me with then you should contact the Chair of the Research Ethics Sub-Committee on ethics@xjtlu.edu.cn. When contacting the Research Ethics Sub-Committee administrators, please provide details of the name or description of the study (so that it can be identified), the researcher(s) involved, and the details of the complaint you wish to make.
+
 ---
 
 *Last modified: {{ page.last_modified_at | date: "%B %-d, %Y" }}*
