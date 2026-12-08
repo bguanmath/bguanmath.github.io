@@ -15,7 +15,7 @@ author_profile: true
    Accepted by *Israel Journal of Mathematics*, 2025. [[arXiv](https://arxiv.org/abs/2101.12400)]
 
 2. **An explicit Watson-Ichino formula with CM newforms.**  
-   *Acta Arithmetica*, 203(1):25-58, 2024. [[DOI](https://doi.org/10.4064/aa230225-23-1)] [[arXiv](https://arxiv.org/abs/2202.13301)]
+   *Acta Arithmetica*, 213(1):25-58, 2024. [[DOI](https://doi.org/10.4064/aa230225-23-1)] [[arXiv](https://arxiv.org/abs/2202.13301)]
 
 3. **On the analytic strong multiplicity one for $\mathrm{SL}(2)$.**  
    *International Journal of Number Theory*, 19(10):2419-2426, 2023. [[DOI](https://doi.org/10.1142/S179304212350118X)]
