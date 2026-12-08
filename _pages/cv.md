@@ -37,7 +37,7 @@ Publications and preprints
    [[arXiv](https://arxiv.org/abs/2101.12400)]
 
 2. **An Explicit Watson--Ichino Formula with CM Newforms.**  
-   *Acta Arithmetica*, 203(1):25--58, 2024.  
+   *Acta Arithmetica*, 213(1):25--58, 2024.  
    [[DOI](https://doi.org/10.4064/aa230225-23-1)] [[arXiv](https://arxiv.org/abs/2202.13301)]
 
 3. **On the Analytic Strong Multiplicity One for $\mathrm{SL}(2)$.**  
