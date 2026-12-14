@@ -85,11 +85,17 @@ Part 3. Print System and FAQs【[English Version](https://mp.weixin.qq.com/s/tz8
 **Three Related Formulas in Defining the Number $e$**<br>
 [Written with ChatGPT]({% post_url 2026-09-04-the-number-e-as-a-limit %})
 
+**Continuity of Inverse Functions**<br>
+[Written with ChatGPT]({% post_url 2026-12-15-continuity-inverse %})
+
 **Infinitesimals**<br>
 [Written with ChatGPT]({% post_url 2026-09-28-infinitesimals %})
 
 **Landau Symbols: Big O and Little o**<br>
 [Written with ChatGPT]({% post_url 2026-09-28-landau-symbols %})
+
+**Two Mean Value Theorems: Are They Really Equivalent?**<br>
+[Written with ChatGPT]({% post_url 2026-12-15-mean-value-theorems %})
 
 【Zhihu】**Telescoping Sum 裂项求和 & Fundamental Theorem of Calculus**<br>
 [https://www.zhihu.com/question/53677038/answer/262214740](https://www.zhihu.com/question/53677038/answer/262214740)
