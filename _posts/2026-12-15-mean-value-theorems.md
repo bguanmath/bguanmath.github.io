@@ -224,23 +224,7 @@ f'(x)=
 \end{cases}
 $$
 
-However, $f'$ is not continuous at the origin. Indeed, taking
-
-$$
-x_n=\frac{1}{2n\pi},
-\qquad
-y_n=\frac{1}{(2n+1)\pi},
-$$
-
-we obtain
-
-$$
-f'(x_n)=-1,
-\qquad
-f'(y_n)=1.
-$$
-
-Both sequences converge to zero, but their corresponding derivative values converge to different limits. Thus $\lim_{x\to0}f'(x)$ does not exist.
+However, $f'$ is not continuous at the origin because $\lim\limits_{x\to0}f'(x)$ does not exist.
 
 Consequently, $f$ satisfies the hypotheses of Lagrange's Mean Value Theorem on every closed bounded interval, whereas $f'$ fails to satisfy the continuity hypothesis of the classical Integral Mean Value Theorem on any interval containing the origin.
 
@@ -292,25 +276,6 @@ $$
 Thus $F$ is differentiable everywhere on $\mathbb{R}$.
 
 However, unlike the derivative in the previous example, $F'$ is unbounded near the origin.
-
-To see this, take
-
-$$
-x_n=\frac{1}{\sqrt{2n\pi}},
-\qquad
-y_n=\frac{1}{\sqrt{(2n+1)\pi}}.
-$$
-
-Then
-
-$$
-F'(x_n)
-=-2\sqrt{2n\pi}\longrightarrow-\infty,
-\quad\text{whereas}\quad
-F'(y_n)
-=2\sqrt{(2n+1)\pi}\longrightarrow+\infty.
-$$
-
 Since every Riemann integrable function on a closed bounded interval must be bounded, $F'$ is not Riemann integrable on $[-1,1]$.
 
 Nevertheless, $F$ is continuous on $[-1,1]$ and differentiable on $(-1,1)$. Lagrange's Mean Value Theorem therefore guarantees the existence of $\xi\in(-1,1)$ such that
@@ -416,12 +381,7 @@ $$
 Applying L'Hôpital's rule to this $0/0$ indeterminate form, we obtain
 
 $$
-\begin{aligned}
-f'(c)
-&=\lim_{x\to c^+}\frac{f(x)-f(c)}{x-c}\\
-&=\lim_{x\to c^+}\frac{f'(x)}{1}\\
-&=L.
-\end{aligned}
+f'(c)=\lim_{x\to c^+}\frac{f(x)-f(c)}{x-c}=\lim_{x\to c^+}\frac{f'(x)}{1}=L.
 $$
 
 An identical argument applies to the left-hand limit. $\square$

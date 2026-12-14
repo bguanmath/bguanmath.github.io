@@ -83,7 +83,7 @@ $$
 
 are mapped injectively into two disjoint subsets of $A$, while every point outside $A\cup B$ remains unchanged. Hence $f$ has an inverse function defined on its image.
 
-For every $x\in(-1,1)$, we have $|f(x)|\leq |x|$. Consequently, by the Squeeze Theorem,
+For every $x\in(-1,1)$, we have $\lvert f(x)\rvert\leq \lvert x\rvert$. Consequently, by the Squeeze Theorem,
 
 $$
 \lim_{x\to 0}f(x)=0=f(0).
